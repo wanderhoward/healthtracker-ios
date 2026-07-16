@@ -1,0 +1,63 @@
+# Xcode
+#
+# gitignore 기여자 참고: Global/Xcode.gitignore, Objective-C.gitignore, Swift.gitignore를 함께 갱신할 것
+
+## 사용자별 설정
+xcuserdata/
+
+## 빌드 중간 산출물(기본 경로는 프로젝트 밖이지만, Derived Data 저장 위치를 상대 경로로 바꾼 경우를 대비한 방어적 설정)
+DerivedData/
+
+## Obj-C/Swift 전용
+*.hmap
+
+## 앱 패키징
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## 플레이그라운드
+# timeline.xctimeline
+# playground.xcworkspace
+
+# Swift Package Manager
+#
+# SPM 의존성 소스 코드를 커밋에서 제외하고 싶다면 아래 줄의 주석을 해제할 것.
+# Packages/
+# Package.pins
+# Package.resolved
+# *.xcodeproj
+#
+# Xcode가 .xcworkspacedata 파일과 xcuserdata를 담은 이 디렉터리를 자동 생성하므로,
+# 패키지 설정 파일을 프로젝트에 추가한 경우가 아니라면 아래 줄은 필요하지 않음
+# .swiftpm
+
+.build/
+
+# CocoaPods
+#
+# Pods 디렉터리는 .gitignore에 추가하지 않는 것을 권장한다. 다만 장단점을 스스로 판단해서 결정할 것 — 관련 논의는 아래 링크 참고:
+# https://guides.cocoapods.org/using/using-cocoapods.html#should-i-check-the-pods-directory-into-source-control
+#
+# Pods/
+#
+# Xcode workspace 소스를 커밋에서 제외하고 싶다면 아래 줄의 주석을 해제할 것.
+# *.xcworkspace
+
+# Carthage
+#
+# Carthage 의존성 소스 코드를 커밋에서 제외하고 싶다면 아래 줄의 주석을 해제할 것.
+# Carthage/Checkouts
+# Carthage/Build/
+
+# fastlane
+#
+# 스크린샷은 git 저장소에 보관하지 않는 것을 권장한다.
+# 필요할 때마다 fastlane으로 다시 생성해서 쓸 것.
+# 권장 설정에 대한 자세한 내용은 아래 링크 참고:
+# https://docs.fastlane.tools/best-practices/source-control/#source-control
+
+# fastlane/report.xml
+# fastlane/Preview.html
+# fastlane/screenshots/**/*.png
+# fastlane/test_output

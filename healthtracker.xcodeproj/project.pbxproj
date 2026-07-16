@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6BC0BF643008CE730093F9A6 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 6BC0BF633008CE730093F9A6 /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		6BC0BF463008CD690093F9A6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		6BC0BF383008CD670093F9A6 /* healthtracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = healthtracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		6BC0BF453008CD690093F9A6 /* healthtrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = healthtrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		6BC0BF4F3008CD6A0093F9A6 /* healthtrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = healthtrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6BC0BF633008CE730093F9A6 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		6BC0BF2F3008CD670093F9A6 = {
 			isa = PBXGroup;
 			children = (
+				6BC0BF633008CE730093F9A6 /* .gitignore */,
 				6BC0BF3A3008CD670093F9A6 /* healthtracker */,
 				6BC0BF483008CD690093F9A6 /* healthtrackerTests */,
 				6BC0BF523008CD6A0093F9A6 /* healthtrackerUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6BC0BF643008CE730093F9A6 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
