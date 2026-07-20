@@ -37,7 +37,7 @@ healthtracker/
 
 | 버전 | 상태 | 비고 |
 |---|---|---|
-| v1 — 로컬 트래커 (L0~L10) | 🔄 진행 중 (L0, L1 완료 · L2 진행 중) | 환경설정, Swift 타입 시스템/Optional 완료. struct/class·enum·프로토콜 학습 중 |
+| v1 — 로컬 트래커 (L0~L10) | 🔄 진행 중 (L0~L2 완료 · L3 예정) | 환경설정, Optional, struct/class 값·참조 타입, enum(`RotationType`), 프로토콜, `Exercise` 모델 + Swift Testing 검증 완료. 다음은 클로저·에러 처리·`WorkoutSession` 모델 |
 | v1.5 — Apple Watch 컴패니언 | ⏳ 예정 | |
 | v1.6 — 실시간 세션 조정 엔진 | ⏳ 예정 | 룰 기반 → Foundation Models 확장 |
 | v2 — 서버 전환 | ⏳ 예정 | Spring Boot 4.0 + WebFlux + GraphQL + MongoDB Reactive |
