@@ -1,0 +1,24 @@
+#!/bin/sh
+# post-commit hook: Swift 소스가 바뀐 커밋인데 README.md(학습 진행 현황)가 함께 갱신되지 않았으면
+# 알림만 출력한다(비차단 — 커밋 자체는 항상 성공).
+
+changed=$(git diff-tree --no-commit-id --name-only -r HEAD)
+
+has_swift_change=false
+has_readme_change=false
+
+for f in $changed; do
+    case "$f" in
+        *.swift) has_swift_change=true ;;
+        README.md) has_readme_change=true ;;
+    esac
+done
+
+if [ "$has_swift_change" = true ] && [ "$has_readme_change" = false ]; then
+    echo ""
+    echo "참고: 이번 커밋에 Swift 코드 변경이 있지만 README.md의 학습 진행 현황은 갱신되지 않았습니다."
+    echo "학습 단계(L-step)가 끝난 커밋이라면 README.md도 함께 갱신해 주세요."
+    echo ""
+fi
+
+exit 0
