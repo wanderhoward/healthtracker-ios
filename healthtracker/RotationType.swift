@@ -8,5 +8,5 @@
 nonisolated enum RotationType: Equatable {
     case a
     case b
-    case C
+    case c
 }
