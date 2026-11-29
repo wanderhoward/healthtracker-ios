@@ -240,4 +240,21 @@ struct WorkoutSessionAndExerciseLogTests {
             try workOutSession.addLog(exerciseLog)
         }
     }
+    
+    func ageLabel(_ age: Int?) -> String {
+        guard let age else {
+            return "미입력"
+        }
+        
+        guard age >= 0 else {
+            return "잘못된 값"
+        }
+        return "\(age)세"
+    }
+    
+    @Test func guard_연습_1() {
+        #expect(ageLabel(nil) == "미입력")
+        #expect(ageLabel(-1) == "잘못된 값")
+        #expect(ageLabel(14) == "14세")
+    }
 }
