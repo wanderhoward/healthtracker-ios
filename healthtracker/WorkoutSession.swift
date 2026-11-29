@@ -13,7 +13,7 @@ struct WorkoutSession {
     var logs: [ExerciseLog]
     
     mutating func addLog(_ log: ExerciseLog) throws {
-        if rotationType.exercises.contains(where: { $0.name == log.exerciseName} ) == false {
+        guard rotationType.exercises.contains(where: { $0.name == log.exerciseName} ) else {
             throw ValidationError.illegalExercise
         }
         
