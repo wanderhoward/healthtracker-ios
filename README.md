@@ -7,29 +7,38 @@
 ## 기술 스택
 
 - **언어/UI**: Swift, SwiftUI
-- **아키텍처**: `@Observable` + 리포지토리 패턴(추후 서버 전환을 고려한 저장 계층 분리)
-- **테스트**: Swift Testing
+- **아키텍처**: 클린 아키텍처(`Domain` / `Data` / `Presentation` / `App`) + `@Observable` + 리포지토리 패턴(추후 서버 전환을 고려한 저장 계층 분리)
+- **테스트**: Swift Testing (TDD)
 - **저장소**: 초기엔 없음(메모리 상 데이터) → SwiftData 도입 예정
-- **배포 타깃**: iOS 26.5+
+- **배포 타깃**: iOS 27.2+
 - **연동 예정**: Apple Watch(WatchConnectivity, HealthKit), Foundation Models(온디바이스 AI), GraphQL 기반 서버 연동
 
 ## 요구사항
 
-- Xcode (iOS 26.5 SDK 포함 버전)
-- iOS 26.5 이상 시뮬레이터 또는 실기기
+- Xcode (iOS 27.2 SDK 포함 버전)
+- iOS 27.2 이상 시뮬레이터 또는 실기기
 
 ## 프로젝트 구조
 
 ```
 healthtracker/
-├── healthtracker/          # 앱 소스
-│   ├── healthtrackerApp.swift
-│   ├── ContentView.swift
-│   └── ...
-├── healthtrackerTests/     # Swift Testing 단위 테스트
+├── healthtracker/          # 앱 소스 (클린 아키텍처 레이어)
+│   ├── App/                # 앱 진입점 (healthtrackerApp.swift)
+│   ├── Domain/             # Foundation만 사용하는 핵심 모델
+│   │   ├── Entities/       # ExerciseDefinition, PrescribedExercise, SetPerformance, ExerciseLog, WorkoutSession, RotationType
+│   │   └── Errors/         # ValidationError
+│   ├── Data/               # 데이터 공급 계층
+│   │   └── Seed/           # 시드 데이터 (RotationType+SeedData)
+│   ├── Presentation/       # 화면과 표시용 로직
+│   │   ├── Views/          # ContentView, RotationView
+│   │   └── Formatting/     # RotationType+Display
+│   └── Practice/           # 학습용 연습 코드 (L1, L4)
+├── healthtrackerTests/     # Swift Testing 단위 테스트 (Domain/, Presentation/)
 ├── healthtrackerUITests/   # UI 테스트
-└── .githooks/               # 커스텀 git hook (아래 참고)
+└── .githooks/              # 커스텀 git hook (아래 참고)
 ```
+
+의존 방향은 `Presentation → Domain ← Data`입니다.
 
 ## 학습 진행 현황
 
@@ -37,7 +46,7 @@ healthtracker/
 
 | 버전 | 상태 | 비고 |
 |---|---|---|
-| v1 — 로컬 트래커 (L0~L10) | 🔄 진행 중 (L0~L3 완료 · L4 예정) | 환경설정, Optional, struct/class 값·참조 타입, enum(`RotationType`), 프로토콜, 클로저, 에러 처리(`throws`/`Result`) 완료. `ExerciseDefinition`(마스터)/`PrescribedExercise`(처방)/`SetPerformance`/`ExerciseLog`/`WorkoutSession` 모델 + Swift Testing 검증 완료. 다음은 SwiftUI 기초 |
+| v1 — 로컬 트래커 (L0~L10) | 🔄 진행 중 (L0~L3 완료 · L4 진행 중) | 환경설정, Optional, struct/class 값·참조 타입, enum(`RotationType`), 프로토콜, 클로저, 에러 처리(`throws`/`Result`) 완료. `ExerciseDefinition`(마스터)/`PrescribedExercise`(처방)/`SetPerformance`/`ExerciseLog`/`WorkoutSession` 모델 + Swift Testing 검증 완료. L4(SwiftUI 기초): 뷰 레이아웃·모디파이어, `List`/`ForEach`, Preview로 `RotationView`(로테이션별 운동 목록) 구현. 클린 아키텍처 폴더 구조를 적용하고 표시 이름은 파라미터 테스트(TDD)로 검증 |
 | v1.5 — Apple Watch 컴패니언 | ⏳ 예정 | |
 | v1.6 — 실시간 세션 조정 엔진 | ⏳ 예정 | 룰 기반 → Foundation Models 확장 |
 | v2 — 서버 전환 | ⏳ 예정 | Spring Boot 4.0 + WebFlux + GraphQL + MongoDB Reactive |
