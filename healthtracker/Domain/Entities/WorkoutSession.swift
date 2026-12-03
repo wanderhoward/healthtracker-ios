@@ -17,10 +17,6 @@ struct WorkoutSession {
             throw ValidationError.illegalExercise
         }
         
-        if log.sets.contains(where: { $0.reps < 0 }) {
-            throw ValidationError.negativeValue
-        }
-        
         logs.append(log)
     }
 }
