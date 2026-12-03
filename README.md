@@ -46,7 +46,7 @@ healthtracker/
 
 | 버전 | 상태 | 비고 |
 |---|---|---|
-| v1 — 로컬 트래커 (L0~L10) | 🔄 진행 중 (L0~L3 완료 · L4 진행 중) | 환경설정, Optional, struct/class 값·참조 타입, enum(`RotationType`), 프로토콜, 클로저, 에러 처리(`throws`/`Result`) 완료. `ExerciseDefinition`(마스터)/`PrescribedExercise`(처방)/`SetPerformance`/`ExerciseLog`/`WorkoutSession` 모델 + Swift Testing 검증 완료. L4(SwiftUI 기초): 뷰 레이아웃·모디파이어, `List`/`ForEach`, Preview로 `RotationView`(로테이션별 운동 목록) 구현. 클린 아키텍처 폴더 구조를 적용하고 표시 이름은 파라미터 테스트(TDD)로 검증 |
+| v1 — 로컬 트래커 (L0~L10) | 🔄 진행 중 (L0~L4 완료 · L5 예정) | 환경설정, Optional, struct/class 값·참조 타입, enum(`RotationType`), 프로토콜, 클로저, 에러 처리(`throws`/`Result`) 완료. `ExerciseDefinition`(마스터)/`PrescribedExercise`(처방)/`SetPerformance`/`ExerciseLog`/`WorkoutSession` 모델 + Swift Testing 검증 완료. L4(SwiftUI 기초): 뷰 레이아웃·모디파이어, `List`/`ForEach`, Preview로 `RotationView`(로테이션별 운동 목록) 구현. 클린 아키텍처 폴더 구조를 적용하고 표시 이름은 파라미터 테스트(TDD)로 검증. 다음은 L5(상태와 사용자 입력, 미션은 `docs/`에서 관리) |
 | v1.5 — Apple Watch 컴패니언 | ⏳ 예정 | |
 | v1.6 — 실시간 세션 조정 엔진 | ⏳ 예정 | 룰 기반 → Foundation Models 확장 |
 | v2 — 서버 전환 | ⏳ 예정 | Spring Boot 4.0 + WebFlux + GraphQL + MongoDB Reactive |
