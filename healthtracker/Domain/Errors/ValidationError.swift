@@ -8,5 +8,4 @@
 enum ValidationError: Error {
     case negativeValue
     case tooHigh
-    case illegalExercise
 }

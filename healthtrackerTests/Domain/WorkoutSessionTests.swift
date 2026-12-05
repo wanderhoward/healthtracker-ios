@@ -109,33 +109,15 @@ struct WorkoutSessionTests {
         ])
         
         // When: session.addLog(...) 호출
-        try workOutSession.addLog(exerciseLog)
+        workOutSession.addLog(exerciseLog)
         
-        // Then: 에러 없이 통과하고, session.logs(또는 해당 로그의 sets) 개수가 하나 늘어남
+        // Then: session.logs(또는 해당 로그의 sets) 개수가 하나 늘어남
         #expect(workOutSession.logs.count == 1)
         #expect(workOutSession.logs.map { $0.sets.count }.reduce(0) { $0 + $1 } == 1)
     }
-    
-    @Test func 존재하지_않는_동작_이름은_에러를_던진다() throws {
-        // Given: RotationType의 Exercise 목록에 없는 이름
-        var workOutSession = WorkoutSession(
-            date: Date(),
-            rotationType: RotationType.c,
-            logs: []
-        )
-        let exerciseLog = try ExerciseLog(exerciseName: "데드버그", sets: [
-            SetPerformance(reps: 15, weight: 10.0, painLevel: 0)
-        ])
         
-        // When: addLog(...) 호출
-        // Then: 에러가 던져짐(#expect(throws:)로 확인)
-        #expect(throws: ValidationError.illegalExercise) {
-            try workOutSession.addLog(exerciseLog)
-        }
-    }
-    
     @Test func 다른_로테이션의_운동도_로그에_추가된다() throws {
-        //    Given: 로테이션 A 세션(logs 비어 있음), 로테이션 B에만 있는 운동 이름("시티드 케이블 로우")으로 만든 ExerciseLog
+        // Given: 로테이션 A 세션(logs 비어 있음), 로테이션 B에만 있는 운동 이름("시티드 케이블 로우")으로 만든 ExerciseLog
         var workOutSession = WorkoutSession(
             date: Date(),
             rotationType: RotationType.a,
@@ -145,10 +127,10 @@ struct WorkoutSessionTests {
             SetPerformance(reps: 3, weight: 15.0, painLevel: 1)
         ])
         
-        //    When:  workoutSession.addLog(exerciseLog) 호출
-        try workOutSession.addLog(exerciseLog)
+        // When:  workoutSession.addLog(exerciseLog) 호출
+        workOutSession.addLog(exerciseLog)
         
-        //    Then:  에러 없이 통과하고, workoutSession.logs 개수가 1
+        // Then:  workoutSession.logs 개수가 1
         #expect(workOutSession.logs.count == 1)
     }
 }
