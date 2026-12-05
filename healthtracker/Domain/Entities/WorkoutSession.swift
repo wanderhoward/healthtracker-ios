@@ -9,7 +9,7 @@ import Foundation
 
 struct WorkoutSession {
     let date: Date
-    let rotationType: RotationType
+    let routine: RotationRoutine
     var logs: [ExerciseLog]
     
     mutating func addLog(_ log: ExerciseLog) {

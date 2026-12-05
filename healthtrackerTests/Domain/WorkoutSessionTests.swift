@@ -16,7 +16,7 @@ struct WorkoutSessionTests {
         // Given: WorkoutSession에 ExerciseLog 3개 — 2개는 sets가 비어있지 않고, 1개는 sets가 빈 배열(동작을 건너뛴 경우)
         let workOutSession = try WorkoutSession(
             date: Date(),
-            rotationType: RotationType.a,
+            routine: .sample,
             logs: [
                 ExerciseLog(exerciseName: "데드버그", sets: [
                     SetPerformance(reps: 15, weight: 10.0, painLevel: 0)
@@ -39,7 +39,7 @@ struct WorkoutSessionTests {
         // Given: 로그 A는 sets 3개, 로그 B는 sets 2개, 로그 C는 sets 0개
         let workOutSession = try WorkoutSession(
             date: Date(),
-            rotationType: RotationType.b,
+            routine: .sample,
             logs: [
                 ExerciseLog(exerciseName: "레그프레스(제한 ROM)", sets: [
                     SetPerformance(reps: 15, weight: 30.0, painLevel: 0),
@@ -69,7 +69,7 @@ struct WorkoutSessionTests {
         // Given: 여러 SetPerformance 중 일부만 painLevel이 non-nil
         let workOutSession = try WorkoutSession(
             date: Date(),
-            rotationType: RotationType.c,
+            routine: .sample,
             logs: [
                 ExerciseLog(exerciseName: "시티드 케이블 로우", sets: [
                     SetPerformance(reps: 15, weight: 30.0, painLevel: 0),
@@ -101,7 +101,7 @@ struct WorkoutSessionTests {
         // Given: reps가 양수인 유효한 SetPerformance
         var workOutSession = WorkoutSession(
             date: Date(),
-            rotationType: RotationType.a,
+            routine: .sample,
             logs: []
         )
         let exerciseLog = try ExerciseLog(exerciseName: "데드버그", sets: [
@@ -120,7 +120,7 @@ struct WorkoutSessionTests {
         // Given: 로테이션 A 세션(logs 비어 있음), 로테이션 B에만 있는 운동 이름("시티드 케이블 로우")으로 만든 ExerciseLog
         var workOutSession = WorkoutSession(
             date: Date(),
-            rotationType: RotationType.a,
+            routine: .sample,
             logs: []
         )
         let exerciseLog = try ExerciseLog(exerciseName: "시티드 케이블 로우", sets: [
