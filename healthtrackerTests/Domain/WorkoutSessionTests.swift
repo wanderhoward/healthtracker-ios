@@ -133,4 +133,22 @@ struct WorkoutSessionTests {
             try workOutSession.addLog(exerciseLog)
         }
     }
+    
+    @Test func 다른_로테이션의_운동도_로그에_추가된다() throws {
+        //    Given: 로테이션 A 세션(logs 비어 있음), 로테이션 B에만 있는 운동 이름("시티드 케이블 로우")으로 만든 ExerciseLog
+        var workOutSession = WorkoutSession(
+            date: Date(),
+            rotationType: RotationType.a,
+            logs: []
+        )
+        let exerciseLog = try ExerciseLog(exerciseName: "시티드 케이블 로우", sets: [
+            SetPerformance(reps: 3, weight: 15.0, painLevel: 1)
+        ])
+        
+        //    When:  workoutSession.addLog(exerciseLog) 호출
+        try workOutSession.addLog(exerciseLog)
+        
+        //    Then:  에러 없이 통과하고, workoutSession.logs 개수가 1
+        #expect(workOutSession.logs.count == 1)
+    }
 }
