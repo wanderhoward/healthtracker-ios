@@ -1,0 +1,547 @@
+[
+  {
+    "id": 1,
+    "code": "A",
+    "name": "교정 A — 장요근",
+    "focus": "장요근",
+    "program": "교정",
+    "exercises": [
+      {
+        "exerciseId": 85,
+        "section": "매일 습관 — 골반저근",
+        "order": 1,
+        "target": "15~20회 x 2~3세트(하루 시간대 나눠서)",
+        "weight": null
+      },
+      {
+        "exerciseId": 67,
+        "section": "이완·워밍업",
+        "order": 2,
+        "target": "2분(코로 들이쉬며 배 부풀리기)",
+        "weight": null
+      },
+      {
+        "exerciseId": 2,
+        "section": "이완·워밍업",
+        "order": 3,
+        "target": "10회",
+        "weight": null
+      },
+      {
+        "exerciseId": 65,
+        "section": "이완·워밍업",
+        "order": 4,
+        "target": "한쪽씩 30초 x2 → 양쪽 30초 x1",
+        "weight": null
+      },
+      {
+        "exerciseId": 10,
+        "section": "이완·워밍업",
+        "order": 5,
+        "target": "8회",
+        "weight": null
+      },
+      {
+        "exerciseId": 70,
+        "section": "이완·워밍업",
+        "order": 6,
+        "target": "좌우 각 6회",
+        "weight": null
+      },
+      {
+        "exerciseId": 29,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 7,
+        "target": "2 x 30초(좌우)",
+        "weight": "통증 없는 범위"
+      },
+      {
+        "exerciseId": 15,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 8,
+        "target": "2 x 12회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 17,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 9,
+        "target": "2 x 좌우 8회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 20,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 10,
+        "target": "2 x 좌우 6회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 21,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 11,
+        "target": "2 x 좌우 15~20초",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 16,
+        "section": "집중 교정 — 장요근",
+        "order": 12,
+        "target": "2 x 좌우 12회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 28,
+        "section": "집중 교정 — 장요근",
+        "order": 13,
+        "target": "2 x 좌우 12회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 74,
+        "section": "집중 교정 — 장요근",
+        "order": 14,
+        "target": "2 x 30초",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 22,
+        "section": "집중 교정 — 장요근",
+        "order": 15,
+        "target": "2 x 좌우 12회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 61,
+        "section": "집중 교정 — 장요근",
+        "order": 16,
+        "target": "2 x 30초",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 64,
+        "section": "집중 교정 — 장요근",
+        "order": 17,
+        "target": "2 x 좌우 30초",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 34,
+        "section": "근력 보조 — 상체 당기기",
+        "order": 18,
+        "target": "2 x 12회",
+        "weight": "20kg"
+      },
+      {
+        "exerciseId": 40,
+        "section": "근력 보조 — 상체 당기기",
+        "order": 19,
+        "target": "2 x 12회",
+        "weight": "12.5kg"
+      },
+      {
+        "exerciseId": 41,
+        "section": "근력 보조 — 상체 당기기",
+        "order": 20,
+        "target": "2 x 15회",
+        "weight": "10kg"
+      },
+      {
+        "exerciseId": 36,
+        "section": "근력 보조 — 상체 당기기",
+        "order": 21,
+        "target": "2 x 15회(좌우)",
+        "weight": "초록색 밴드"
+      },
+      {
+        "exerciseId": 54,
+        "section": "저충격 유산소",
+        "order": 22,
+        "target": "RPE 5~6, 20분",
+        "weight": null
+      },
+      {
+        "exerciseId": 57,
+        "section": "저충격 유산소",
+        "order": 23,
+        "target": "RPE 5, 10분",
+        "weight": null
+      },
+      {
+        "exerciseId": 65,
+        "section": "마무리 이완",
+        "order": 24,
+        "target": "30초 x 2",
+        "weight": null
+      },
+      {
+        "exerciseId": 72,
+        "section": "마무리 이완",
+        "order": 25,
+        "target": "30초 x 2",
+        "weight": null
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "code": "B",
+    "name": "교정 B — 둔근",
+    "focus": "둔근",
+    "program": "교정",
+    "exercises": [
+      {
+        "exerciseId": 85,
+        "section": "매일 습관 — 골반저근",
+        "order": 1,
+        "target": "15~20회 x 2~3세트(하루 시간대 나눠서)",
+        "weight": null
+      },
+      {
+        "exerciseId": 67,
+        "section": "이완·워밍업",
+        "order": 2,
+        "target": "2분(코로 들이쉬며 배 부풀리기)",
+        "weight": null
+      },
+      {
+        "exerciseId": 2,
+        "section": "이완·워밍업",
+        "order": 3,
+        "target": "10회",
+        "weight": null
+      },
+      {
+        "exerciseId": 65,
+        "section": "이완·워밍업",
+        "order": 4,
+        "target": "한쪽씩 30초 x2 → 양쪽 30초 x1",
+        "weight": null
+      },
+      {
+        "exerciseId": 10,
+        "section": "이완·워밍업",
+        "order": 5,
+        "target": "8회",
+        "weight": null
+      },
+      {
+        "exerciseId": 3,
+        "section": "이완·워밍업",
+        "order": 6,
+        "target": "각 10회",
+        "weight": null
+      },
+      {
+        "exerciseId": 29,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 7,
+        "target": "2 x 30초(좌우)",
+        "weight": "통증 없는 범위"
+      },
+      {
+        "exerciseId": 15,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 8,
+        "target": "2 x 12회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 17,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 9,
+        "target": "2 x 좌우 8회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 20,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 10,
+        "target": "2 x 좌우 6회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 21,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 11,
+        "target": "2 x 좌우 15~20초",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 25,
+        "section": "집중 교정 — 둔근",
+        "order": 12,
+        "target": "2 x 좌우 15회",
+        "weight": "노란색 밴드"
+      },
+      {
+        "exerciseId": 22,
+        "section": "집중 교정 — 둔근",
+        "order": 13,
+        "target": "2 x 좌우 12회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 19,
+        "section": "집중 교정 — 둔근",
+        "order": 14,
+        "target": "2 x 좌우 10걸음",
+        "weight": "미니 밴드(무릎 위)"
+      },
+      {
+        "exerciseId": 51,
+        "section": "집중 교정 — 둔근",
+        "order": 15,
+        "target": "2 x 15회",
+        "weight": "가장 가벼운 핀부터"
+      },
+      {
+        "exerciseId": 49,
+        "section": "집중 교정 — 둔근",
+        "order": 16,
+        "target": "2 x 좌우 12회",
+        "weight": "가장 가벼운 무게"
+      },
+      {
+        "exerciseId": 61,
+        "section": "집중 교정 — 둔근",
+        "order": 17,
+        "target": "2 x 30초",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 46,
+        "section": "근력 보조 — 하체",
+        "order": 18,
+        "target": "2 x 12회",
+        "weight": "15kg"
+      },
+      {
+        "exerciseId": 48,
+        "section": "근력 보조 — 하체",
+        "order": 19,
+        "target": "2 x 12회",
+        "weight": "가장 가벼운 핀부터"
+      },
+      {
+        "exerciseId": 45,
+        "section": "근력 보조 — 하체",
+        "order": 20,
+        "target": "2 x 12회",
+        "weight": "가벼운 무게"
+      },
+      {
+        "exerciseId": 54,
+        "section": "저충격 유산소",
+        "order": 21,
+        "target": "RPE 5~6, 20분",
+        "weight": null
+      },
+      {
+        "exerciseId": 57,
+        "section": "저충격 유산소",
+        "order": 22,
+        "target": "RPE 5, 10분",
+        "weight": null
+      },
+      {
+        "exerciseId": 65,
+        "section": "마무리 이완",
+        "order": 23,
+        "target": "30초 x 2",
+        "weight": null
+      },
+      {
+        "exerciseId": 72,
+        "section": "마무리 이완",
+        "order": 24,
+        "target": "30초 x 2",
+        "weight": null
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "code": "C",
+    "name": "교정 C — 허리 안정화",
+    "focus": "허리 안정화",
+    "program": "교정",
+    "exercises": [
+      {
+        "exerciseId": 85,
+        "section": "매일 습관 — 골반저근",
+        "order": 1,
+        "target": "15~20회 x 2~3세트(하루 시간대 나눠서)",
+        "weight": null
+      },
+      {
+        "exerciseId": 67,
+        "section": "이완·워밍업",
+        "order": 2,
+        "target": "2분(코로 들이쉬며 배 부풀리기)",
+        "weight": null
+      },
+      {
+        "exerciseId": 2,
+        "section": "이완·워밍업",
+        "order": 3,
+        "target": "10회",
+        "weight": null
+      },
+      {
+        "exerciseId": 65,
+        "section": "이완·워밍업",
+        "order": 4,
+        "target": "한쪽씩 30초 x2 → 양쪽 30초 x1",
+        "weight": null
+      },
+      {
+        "exerciseId": 10,
+        "section": "이완·워밍업",
+        "order": 5,
+        "target": "8회",
+        "weight": null
+      },
+      {
+        "exerciseId": 1,
+        "section": "이완·워밍업",
+        "order": 6,
+        "target": "앞뒤 10회씩",
+        "weight": null
+      },
+      {
+        "exerciseId": 29,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 7,
+        "target": "2 x 30초(좌우)",
+        "weight": "통증 없는 범위"
+      },
+      {
+        "exerciseId": 15,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 8,
+        "target": "2 x 12회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 17,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 9,
+        "target": "2 x 좌우 8회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 20,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 10,
+        "target": "2 x 좌우 6회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 21,
+        "section": "교정 기본 블록 — 매일 공통",
+        "order": 11,
+        "target": "2 x 좌우 15~20초",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 18,
+        "section": "집중 교정 — 허리 안정화",
+        "order": 12,
+        "target": "2 x 5회(매 회 8~10초 유지)",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 26,
+        "section": "집중 교정 — 허리 안정화",
+        "order": 13,
+        "target": "2 x 좌우 10회(밀고 2초 유지)",
+        "weight": "가벼운 무게"
+      },
+      {
+        "exerciseId": 23,
+        "section": "집중 교정 — 허리 안정화",
+        "order": 14,
+        "target": "2 x 좌우 20m(또는 30초)",
+        "weight": "덤벨 5kg(기울면 감량)"
+      },
+      {
+        "exerciseId": 16,
+        "section": "집중 교정 — 허리 안정화",
+        "order": 15,
+        "target": "2 x 좌우 10회",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 62,
+        "section": "집중 교정 — 허리 안정화",
+        "order": 16,
+        "target": "2 x 좌우 30초",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 72,
+        "section": "집중 교정 — 허리 안정화",
+        "order": 17,
+        "target": "2 x 30초",
+        "weight": "맨몸"
+      },
+      {
+        "exerciseId": 38,
+        "section": "근력 보조 — 견갑·상체",
+        "order": 18,
+        "target": "2 x 12회",
+        "weight": "17.5kg"
+      },
+      {
+        "exerciseId": 6,
+        "section": "근력 보조 — 견갑·상체",
+        "order": 19,
+        "target": "2 x 15회",
+        "weight": "가벼운 밴드"
+      },
+      {
+        "exerciseId": 37,
+        "section": "근력 보조 — 견갑·상체",
+        "order": 20,
+        "target": "2 x 12~15회",
+        "weight": "1kg"
+      },
+      {
+        "exerciseId": 33,
+        "section": "근력 보조 — 견갑·상체",
+        "order": 21,
+        "target": "2 x 12회",
+        "weight": "5kg"
+      },
+      {
+        "exerciseId": 54,
+        "section": "저충격 유산소",
+        "order": 22,
+        "target": "RPE 5~6, 20분",
+        "weight": null
+      },
+      {
+        "exerciseId": 57,
+        "section": "저충격 유산소",
+        "order": 23,
+        "target": "RPE 5, 10분",
+        "weight": null
+      },
+      {
+        "exerciseId": 65,
+        "section": "마무리 이완",
+        "order": 24,
+        "target": "30초 x 2",
+        "weight": null
+      },
+      {
+        "exerciseId": 64,
+        "section": "마무리 이완",
+        "order": 25,
+        "target": "좌우 30초",
+        "weight": null
+      }
+    ]
+  }
+]
