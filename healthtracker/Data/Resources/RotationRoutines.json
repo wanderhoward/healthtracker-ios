@@ -3,7 +3,7 @@
     "id": 1,
     "name": "교정 A — 장요근",
     "focusAreaCode": "ILIOPSOAS",
-    "programCode": "CORRECTION",
+    "trainingProgramCode": "CORRECTION",
     "sections": [
       {
         "id": 1,
@@ -334,7 +334,7 @@
     "id": 2,
     "name": "교정 B — 둔근",
     "focusAreaCode": "GLUTE",
-    "programCode": "CORRECTION",
+    "trainingProgramCode": "CORRECTION",
     "sections": [
       {
         "id": 8,
@@ -655,7 +655,7 @@
     "id": 3,
     "name": "교정 C — 허리 안정화",
     "focusAreaCode": "LUMBAR_STABILITY",
-    "programCode": "CORRECTION",
+    "trainingProgramCode": "CORRECTION",
     "sections": [
       {
         "id": 15,
