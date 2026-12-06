@@ -8,9 +8,9 @@
       {
         "id": 1,
         "name": "매일 습관 — 골반저근",
-        "kindCode": "HABIT",
+        "sectionKindCode": "HABIT",
         "order": 1,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 1,
             "exerciseId": 85,
@@ -25,9 +25,9 @@
       {
         "id": 2,
         "name": "이완·워밍업",
-        "kindCode": "WARMUP",
+        "sectionKindCode": "WARMUP",
         "order": 2,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 2,
             "exerciseId": 67,
@@ -78,9 +78,9 @@
       {
         "id": 3,
         "name": "교정 기본 블록 — 매일 공통",
-        "kindCode": "MAIN",
+        "sectionKindCode": "MAIN",
         "order": 3,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 7,
             "exerciseId": 29,
@@ -146,9 +146,9 @@
       {
         "id": 4,
         "name": "집중 교정 — 장요근",
-        "kindCode": "MAIN",
+        "sectionKindCode": "MAIN",
         "order": 4,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 12,
             "exerciseId": 16,
@@ -226,9 +226,9 @@
       {
         "id": 5,
         "name": "근력 보조 — 상체 당기기",
-        "kindCode": "MAIN",
+        "sectionKindCode": "MAIN",
         "order": 5,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 18,
             "exerciseId": 34,
@@ -279,9 +279,9 @@
       {
         "id": 6,
         "name": "저충격 유산소",
-        "kindCode": "CARDIO",
+        "sectionKindCode": "CARDIO",
         "order": 6,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 22,
             "exerciseId": 54,
@@ -305,9 +305,9 @@
       {
         "id": 7,
         "name": "마무리 이완",
-        "kindCode": "COOLDOWN",
+        "sectionKindCode": "COOLDOWN",
         "order": 7,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 24,
             "exerciseId": 65,
@@ -339,9 +339,9 @@
       {
         "id": 8,
         "name": "매일 습관 — 골반저근",
-        "kindCode": "HABIT",
+        "sectionKindCode": "HABIT",
         "order": 1,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 26,
             "exerciseId": 85,
@@ -356,9 +356,9 @@
       {
         "id": 9,
         "name": "이완·워밍업",
-        "kindCode": "WARMUP",
+        "sectionKindCode": "WARMUP",
         "order": 2,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 27,
             "exerciseId": 67,
@@ -409,9 +409,9 @@
       {
         "id": 10,
         "name": "교정 기본 블록 — 매일 공통",
-        "kindCode": "MAIN",
+        "sectionKindCode": "MAIN",
         "order": 3,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 32,
             "exerciseId": 29,
@@ -477,9 +477,9 @@
       {
         "id": 11,
         "name": "집중 교정 — 둔근",
-        "kindCode": "MAIN",
+        "sectionKindCode": "MAIN",
         "order": 4,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 37,
             "exerciseId": 25,
@@ -557,9 +557,9 @@
       {
         "id": 12,
         "name": "근력 보조 — 하체",
-        "kindCode": "MAIN",
+        "sectionKindCode": "MAIN",
         "order": 5,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 43,
             "exerciseId": 46,
@@ -600,9 +600,9 @@
       {
         "id": 13,
         "name": "저충격 유산소",
-        "kindCode": "CARDIO",
+        "sectionKindCode": "CARDIO",
         "order": 6,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 46,
             "exerciseId": 54,
@@ -626,9 +626,9 @@
       {
         "id": 14,
         "name": "마무리 이완",
-        "kindCode": "COOLDOWN",
+        "sectionKindCode": "COOLDOWN",
         "order": 7,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 48,
             "exerciseId": 65,
@@ -660,9 +660,9 @@
       {
         "id": 15,
         "name": "매일 습관 — 골반저근",
-        "kindCode": "HABIT",
+        "sectionKindCode": "HABIT",
         "order": 1,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 50,
             "exerciseId": 85,
@@ -677,9 +677,9 @@
       {
         "id": 16,
         "name": "이완·워밍업",
-        "kindCode": "WARMUP",
+        "sectionKindCode": "WARMUP",
         "order": 2,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 51,
             "exerciseId": 67,
@@ -730,9 +730,9 @@
       {
         "id": 17,
         "name": "교정 기본 블록 — 매일 공통",
-        "kindCode": "MAIN",
+        "sectionKindCode": "MAIN",
         "order": 3,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 56,
             "exerciseId": 29,
@@ -798,9 +798,9 @@
       {
         "id": 18,
         "name": "집중 교정 — 허리 안정화",
-        "kindCode": "MAIN",
+        "sectionKindCode": "MAIN",
         "order": 4,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 61,
             "exerciseId": 18,
@@ -884,9 +884,9 @@
       {
         "id": 19,
         "name": "근력 보조 — 견갑·상체",
-        "kindCode": "MAIN",
+        "sectionKindCode": "MAIN",
         "order": 5,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 67,
             "exerciseId": 38,
@@ -937,9 +937,9 @@
       {
         "id": 20,
         "name": "저충격 유산소",
-        "kindCode": "CARDIO",
+        "sectionKindCode": "CARDIO",
         "order": 6,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 71,
             "exerciseId": 54,
@@ -963,9 +963,9 @@
       {
         "id": 21,
         "name": "마무리 이완",
-        "kindCode": "COOLDOWN",
+        "sectionKindCode": "COOLDOWN",
         "order": 7,
-        "exercises": [
+        "sectionExercises": [
           {
             "id": 73,
             "exerciseId": 65,

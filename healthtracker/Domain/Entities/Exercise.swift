@@ -6,7 +6,7 @@
 //
 
 /// 운동 카탈로그의 한 항목. Exercises.json의 한 항목.
-struct Exercise: Equatable, Identifiable {
+nonisolated struct Exercise: Equatable, Identifiable {
     let id: Int
     let category: ExerciseCategory       // 운동 유형 (ExerciseCategory 참조)
     let method: ExerciseMethod   // 운동 방식 (ExerciseMethod 참조)

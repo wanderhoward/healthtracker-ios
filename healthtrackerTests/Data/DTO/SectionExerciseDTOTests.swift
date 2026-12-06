@@ -225,12 +225,12 @@ struct SectionExerciseDTOTests {
         let exercises = [Exercise.make(id: 1)]
         let dto = makeDTO(exerciseId: 99)
 
-        // When / Then: RoutineDataError.exerciseNotFound
+        // When / Then: SectionExerciseDataError.exerciseNotFound
         #expect {
             try dto.toDomain(exercises: exercises)
         } throws: { error in
-            guard let routineError = error as? RoutineDataError,
-                  case .exerciseNotFound = routineError else {
+            guard let sectionExerciseError = error as? SectionExerciseDataError,
+                  case .exerciseNotFound = sectionExerciseError else {
                 return false
             }
             return true
@@ -288,7 +288,7 @@ struct SectionExerciseDTOTests {
         let exercises = [Exercise.make(id: 1, method: method)]
         let dto = field.dto(minimum: 1, maximum: nil)
 
-        // When / Then: RoutineDataError.invalidRange
+        // When / Then: SectionExerciseDataError.invalidRange
         #expect {
             try dto.toDomain(exercises: exercises)
         } throws: { error in
@@ -311,7 +311,7 @@ struct SectionExerciseDTOTests {
         let exercises = [Exercise.make(id: 1, method: method)]
         let dto = field.dto(minimum: nil, maximum: 3)
 
-        // When / Then: RoutineDataError.invalidRange
+        // When / Then: SectionExerciseDataError.invalidRange
         #expect {
             try dto.toDomain(exercises: exercises)
         } throws: { error in
@@ -334,7 +334,7 @@ struct SectionExerciseDTOTests {
         let exercises = [Exercise.make(id: 1, method: method)]
         let dto = field.dto(minimum: 5, maximum: 3)
 
-        // When / Then: RoutineDataError.invalidRange (범위 생성 전에 검증해서 죽지 않는다)
+        // When / Then: SectionExerciseDataError.invalidRange (범위 생성 전에 검증해서 죽지 않는다)
         #expect {
             try dto.toDomain(exercises: exercises)
         } throws: { error in
@@ -418,7 +418,7 @@ struct SectionExerciseDTOTests {
             recommendedSetsMaximum: 2
         )
 
-        // When / Then: RoutineDataError.methodMismatch
+        // When / Then: SectionExerciseDataError.methodMismatch
         #expect {
             try dto.toDomain(exercises: exercises)
         } throws: { error in
@@ -443,7 +443,7 @@ struct SectionExerciseDTOTests {
             recommendedSecondsMaximum: 1200
         )
 
-        // When / Then: RoutineDataError.methodMismatch
+        // When / Then: SectionExerciseDataError.methodMismatch
         #expect {
             try dto.toDomain(exercises: exercises)
         } throws: { error in
@@ -559,16 +559,16 @@ struct SectionExerciseDTOTests {
     // MARK: - 도우미
 
     private func isInvalidRange(_ error: any Error) -> Bool {
-        guard let routineError = error as? RoutineDataError,
-              case .invalidRange = routineError else {
+        guard let sectionExerciseError = error as? SectionExerciseDataError,
+              case .invalidRange = sectionExerciseError else {
             return false
         }
         return true
     }
 
     private func isMethodMismatch(_ error: any Error) -> Bool {
-        guard let routineError = error as? RoutineDataError,
-              case .methodMismatch = routineError else {
+        guard let sectionExerciseError = error as? SectionExerciseDataError,
+              case .methodMismatch = sectionExerciseError else {
             return false
         }
         return true

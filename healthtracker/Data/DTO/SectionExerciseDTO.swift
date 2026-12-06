@@ -27,7 +27,7 @@ nonisolated struct SectionExerciseDTO: Decodable {
         }
 
         guard let findExercise else {
-            throw RoutineDataError.exerciseNotFound("Exercise ID is invalid value : \(exerciseId)")
+            throw SectionExerciseDataError.exerciseNotFound("Exercise ID is invalid value : \(exerciseId)")
         }
 
         let sets = try makeRange(
@@ -118,11 +118,11 @@ nonisolated struct SectionExerciseDTO: Decodable {
             return nil
         case let (minimum?, maximum?):
             guard minimum <= maximum else {
-                throw RoutineDataError.invalidRange("Recommended \(name) minimum is greater than maximum : \(minimum) > \(maximum)")
+                throw SectionExerciseDataError.invalidRange("Recommended \(name) minimum is greater than maximum : \(minimum) > \(maximum)")
             }
             return minimum...maximum
         default:
-            throw RoutineDataError.invalidRange("Recommended \(name) needs both minimum and maximum")
+            throw SectionExerciseDataError.invalidRange("Recommended \(name) needs both minimum and maximum")
         }
     }
 
@@ -135,7 +135,7 @@ nonisolated struct SectionExerciseDTO: Decodable {
         methodCode: String
     ) throws {
         if !hasValue && isUsed && isRequired {
-            throw RoutineDataError.methodMismatch("Method \(methodCode) requires Recommended \(name)")
+            throw SectionExerciseDataError.methodMismatch("Method \(methodCode) requires Recommended \(name)")
         }
     }
 }

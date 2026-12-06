@@ -6,7 +6,7 @@
 //
 
 /// 운동 방식 (횟수형, 시간 유지형 등). ExerciseMethods.json의 항목이며 code가 식별자다.
-struct ExerciseMethod: Equatable, Identifiable {
+nonisolated struct ExerciseMethod: Equatable, Identifiable {
     let code: String         // 예: REPS, HOLD, REPS_HOLD, CARDIO
     let name: String         // 예: 횟수형
     let usesSets: Bool       // 세트 수를 쓰는가
