@@ -15,7 +15,11 @@ nonisolated struct ExerciseDTO: Decodable {
     let summary: String?
     let videoURL: String?
 
-    func toDomain(exerciseCategories: [ExerciseCategory], exerciseMethods: [ExerciseMethod], focusAreas: [FocusArea]) throws -> Exercise {
+    func toDomain(
+        exerciseCategories: [ExerciseCategory],
+        exerciseMethods: [ExerciseMethod],
+        focusAreas: [FocusArea]
+    ) throws -> Exercise {
         let findExerciseCategory = exerciseCategories.first { exerciseCategory in
             exerciseCategory.code == self.categoryCode
         }
@@ -40,7 +44,15 @@ nonisolated struct ExerciseDTO: Decodable {
             throw ExerciseDataError.focusAreaNotFound("Focus Area code is invalid value : \(focusAreaCode)")
         }
 
-        return Exercise(id: id, category: findExerciseCategory, method: findExerciseMethod, focusArea: findFocusArea,
-                        name: name, title: title, summary: summary, videoURL: videoURL)
+        return Exercise(
+            id: id,
+            category: findExerciseCategory,
+            method: findExerciseMethod,
+            focusArea: findFocusArea,
+            name: name,
+            title: title,
+            summary: summary,
+            videoURL: videoURL
+        )
     }
 }

@@ -15,7 +15,14 @@ nonisolated struct ExerciseMethodDTO: Decodable {
     let usesRpe: Bool
 
     func toDomain() -> ExerciseMethod {
-        ExerciseMethod(code: code, name: name, usesSets: usesSets, usesReps: usesReps,
-                       usesSeconds: usesSeconds, usesWeight: usesWeight, usesRpe: usesRpe)
+        ExerciseMethod(
+            code: code,
+            name: name,
+            usesSets: usesSets,
+            usesReps: usesReps,
+            usesSeconds: usesSeconds,
+            usesWeight: usesWeight,
+            usesRpe: usesRpe
+        )
     }
 }
