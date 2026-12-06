@@ -1,5 +1,5 @@
 //
-//  ResourceDataLoader.swift
+//  ExerciseCategoryDataLoader.swift
 //  healthtracker
 //
 //  Created by wanderhoward on 12/6/26.
@@ -16,10 +16,10 @@ struct ExerciseCategoryDataLoader {
         }
         
         let data = try Data(contentsOf: url)
-        return try Self.decodeExerciseCategories(data)
+        return try Self.decode(data)
     }
     
-    static func decodeExerciseCategories(_ data: Data) throws -> [ExerciseCategory] {
+    static func decode(_ data: Data) throws -> [ExerciseCategory] {
         let dtos = try JSONDecoder().decode([ExerciseCategoryDTO].self, from: data)
         return dtos.map { $0.toDomain() }
     }
