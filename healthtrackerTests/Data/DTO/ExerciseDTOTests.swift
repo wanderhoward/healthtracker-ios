@@ -166,12 +166,12 @@ struct ExerciseDTOTests {
         let exerciseCategoryName = "코어 고관절"
         
         let exerciseMethodCode        = "CARDIO"
-        let exerciseMethodName        = "시간 유지형"
-        let exerciseMethodUsesSets    = true
+        let exerciseMethodName        = "지속 시간+강도형"
+        let exerciseMethodUsesSets    = false
         let exerciseMethodUsesReps    = false
         let exerciseMethodUsesSeconds = true
-        let exerciseMethodUsesWeight  = true
-        let exerciseMethodUsesRpe     = false
+        let exerciseMethodUsesWeight  = false
+        let exerciseMethodUsesRpe     = true
         
         let focusAreaCode = "ILIOPSOAS"
         let focusAreaName = "장요근"
