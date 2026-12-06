@@ -1,0 +1,4 @@
+[
+  { "id": 1, "title": "클린 코드", "author": "로버트 마틴", "pages": 584, "series": null },
+  { "id": 2, "title": "리팩터링", "author": "마틴 파울러", "pages": 520, "series": "Signature" }
+]
