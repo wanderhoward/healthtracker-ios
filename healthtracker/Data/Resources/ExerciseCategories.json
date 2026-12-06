@@ -1,34 +1,34 @@
 [
   {
-    "id": 1,
+    "code": "WARMUP",
     "name": "워밍업"
   },
   {
-    "id": 2,
+    "code": "CORE_HIP",
     "name": "코어 고관절"
   },
   {
-    "id": 3,
+    "code": "UPPER_PULL_SCAPULA",
     "name": "상체 당기기 견갑"
   },
   {
-    "id": 4,
+    "code": "LOWER_BALANCE",
     "name": "하체 밸런스"
   },
   {
-    "id": 5,
+    "code": "AEROBIC",
     "name": "유산소"
   },
   {
-    "id": 6,
+    "code": "COOLDOWN_STRETCH",
     "name": "쿨다운 스트레칭"
   },
   {
-    "id": 7,
+    "code": "UPPER_PUSH",
     "name": "상체 밀기 가슴어깨삼두"
   },
   {
-    "id": 8,
+    "code": "PELVIC_FLOOR",
     "name": "골반저근"
   }
 ]

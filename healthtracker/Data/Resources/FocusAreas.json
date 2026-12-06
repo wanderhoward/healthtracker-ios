@@ -1,0 +1,38 @@
+[
+  {
+    "code": "ILIOPSOAS",
+    "name": "장요근"
+  },
+  {
+    "code": "GLUTE",
+    "name": "둔근"
+  },
+  {
+    "code": "LUMBAR_STABILITY",
+    "name": "허리 안정화"
+  },
+  {
+    "code": "PELVIC_FLOOR",
+    "name": "골반저근"
+  },
+  {
+    "code": "UPPER_PULL",
+    "name": "상체 당기기"
+  },
+  {
+    "code": "UPPER_PUSH",
+    "name": "상체 밀기"
+  },
+  {
+    "code": "LOWER_BODY",
+    "name": "하체"
+  },
+  {
+    "code": "THORACIC",
+    "name": "흉추"
+  },
+  {
+    "code": "FULL_BODY",
+    "name": "전신"
+  }
+]

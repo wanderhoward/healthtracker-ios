@@ -1,15 +1,13 @@
 //
-//  RoutineExerciseDTO.swift
+//  SectionExerciseDTO.swift
 //  healthtracker
 //
 //  Created by wanderhoward on 12/6/26.
 //
 
-nonisolated struct RoutineExerciseDTO: Decodable {
+nonisolated struct SectionExerciseDTO: Decodable {
     let id: Int
     let exerciseId: Int
-    let section: String
-    let order: Int
     let recommendedSetsMinimum: Int?        // 최소 권장 세트 수
     let recommendedSetsMaximum: Int?        // 최대 권장 세트 수
     let recommendedRepsMinimum: Int?        // 최소 세트별 권장하는 동작 수

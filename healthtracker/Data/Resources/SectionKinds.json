@@ -1,0 +1,22 @@
+[
+  {
+    "code": "WARMUP",
+    "name": "워밍업"
+  },
+  {
+    "code": "MAIN",
+    "name": "메인"
+  },
+  {
+    "code": "CARDIO",
+    "name": "유산소"
+  },
+  {
+    "code": "COOLDOWN",
+    "name": "마무리"
+  },
+  {
+    "code": "HABIT",
+    "name": "매일 습관"
+  }
+]

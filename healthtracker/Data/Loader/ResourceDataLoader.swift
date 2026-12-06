@@ -19,13 +19,13 @@ struct ResourceDataLoader {
         return try Self.decodeExercises(data)
     }
     
-    func exerciseTypes() throws -> [ExerciseType] {
-        guard let url = bundle.url(forResource: "ExerciseTypes", withExtension: "json") else {
-            throw ResourceDataError.fileNotFound("ExerciseTypes.json")
+    func exerciseCategories() throws -> [ExerciseCategory] {
+        guard let url = bundle.url(forResource: "ExerciseCategories", withExtension: "json") else {
+            throw ResourceDataError.fileNotFound("ExerciseCategories.json")
         }
         
         let data = try Data(contentsOf: url)
-        return try Self.decodeExerciseTypes(data)
+        return try Self.decodeExerciseCategories(data)
     }
     
     func rotationRoutines() throws -> [RotationRoutine] {
@@ -38,14 +38,14 @@ struct ResourceDataLoader {
     }
     
     static func decodeExercises(_ data: Data) throws -> [Exercise] {
-        let exerciseTypes = exerciseTypes()
+        let exerciseCategories = exerciseCategories()
         
         let dtos = try JSONDecoder().decode([ExerciseDTO].self, from: data)
-        return dtos.map { $0.toDomain(exerciseTypes: exerciseTypes) }
+        return dtos.map { $0.toDomain(exerciseCategories: exerciseCategories) }
     }
     
-    static func decodeExerciseTypes(_ data: Data) throws -> [ExerciseType] {
-        let dtos = try JSONDecoder().decode([ExerciseTypeDTO].self, from: data)
+    static func decodeExerciseCategories(_ data: Data) throws -> [ExerciseCategory] {
+        let dtos = try JSONDecoder().decode([ExerciseCategoryDTO].self, from: data)
         return dtos.map { $0.toDomain() }
     }
     

@@ -7,30 +7,40 @@
 
 nonisolated struct ExerciseDTO: Decodable {
     let id: Int
-    let typeId: Int
-    let methodId: Int
+    let categoryCode: String
+    let methodCode: String
+    let focusAreaCode: String
     let name: String
     let title: String?
     let summary: String?
     let videoURL: String?
 
-    func toDomain(exerciseTypes: [ExerciseType], exerciseMethods: [ExerciseMethod]) throws -> Exercise {
-        let findExerciseType = exerciseTypes.first { exerciseType in
-            exerciseType.id == self.typeId
+    func toDomain(exerciseCategories: [ExerciseCategory], exerciseMethods: [ExerciseMethod], focusAreas: [FocusArea]) throws -> Exercise {
+        let findExerciseCategory = exerciseCategories.first { exerciseCategory in
+            exerciseCategory.code == self.categoryCode
         }
 
-        guard let findExerciseType else {
-            throw ExerciseDataError.exerciseTypeNotFound("Exercise Type ID is invalid value : \(typeId)")
+        guard let findExerciseCategory else {
+            throw ExerciseDataError.exerciseCategoryNotFound("Exercise Category code is invalid value : \(categoryCode)")
         }
 
         let findExerciseMethod = exerciseMethods.first { exerciseMethod in
-            exerciseMethod.id == self.methodId
+            exerciseMethod.code == self.methodCode
         }
 
         guard let findExerciseMethod else {
-            throw ExerciseDataError.exerciseMethodNotFound("Exercise Method ID is invalid value : \(methodId)")
+            throw ExerciseDataError.exerciseMethodNotFound("Exercise Method code is invalid value : \(methodCode)")
         }
 
-        return Exercise(id: id, type: findExerciseType, method: findExerciseMethod, name: name, title: title, summary: summary, videoURL: videoURL)
+        let findFocusArea = focusAreas.first { focusArea in
+            focusArea.code == self.focusAreaCode
+        }
+
+        guard let findFocusArea else {
+            throw ExerciseDataError.focusAreaNotFound("Focus Area code is invalid value : \(focusAreaCode)")
+        }
+
+        return Exercise(id: id, category: findExerciseCategory, method: findExerciseMethod, focusArea: findFocusArea,
+                        name: name, title: title, summary: summary, videoURL: videoURL)
     }
 }

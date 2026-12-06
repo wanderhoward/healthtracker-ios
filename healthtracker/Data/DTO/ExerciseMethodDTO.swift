@@ -6,7 +6,6 @@
 //
 
 nonisolated struct ExerciseMethodDTO: Decodable {
-    let id: Int
     let code: String
     let name: String
     let usesSets: Bool
@@ -16,7 +15,7 @@ nonisolated struct ExerciseMethodDTO: Decodable {
     let usesRpe: Bool
 
     func toDomain() -> ExerciseMethod {
-        ExerciseMethod(id: id, code: code, name: name, usesSets: usesSets, usesReps: usesReps,
+        ExerciseMethod(code: code, name: name, usesSets: usesSets, usesReps: usesReps,
                        usesSeconds: usesSeconds, usesWeight: usesWeight, usesRpe: usesRpe)
     }
 }

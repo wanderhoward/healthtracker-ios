@@ -1,0 +1,38 @@
+[
+  {
+    "code": "REPS",
+    "name": "횟수형",
+    "usesSets": true,
+    "usesReps": true,
+    "usesSeconds": false,
+    "usesWeight": true,
+    "usesRpe": false
+  },
+  {
+    "code": "HOLD",
+    "name": "시간 유지형",
+    "usesSets": true,
+    "usesReps": false,
+    "usesSeconds": true,
+    "usesWeight": true,
+    "usesRpe": false
+  },
+  {
+    "code": "REPS_HOLD",
+    "name": "횟수+유지형",
+    "usesSets": true,
+    "usesReps": true,
+    "usesSeconds": true,
+    "usesWeight": true,
+    "usesRpe": false
+  },
+  {
+    "code": "CARDIO",
+    "name": "지속 시간+강도형",
+    "usesSets": false,
+    "usesReps": false,
+    "usesSeconds": true,
+    "usesWeight": false,
+    "usesRpe": true
+  }
+]

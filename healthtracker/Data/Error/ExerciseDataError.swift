@@ -6,6 +6,7 @@
 //
 
 enum ExerciseDataError: Error, Equatable {
-    case exerciseTypeNotFound(String)
+    case exerciseCategoryNotFound(String)
     case exerciseMethodNotFound(String)
+    case focusAreaNotFound(String)
 }
