@@ -16,4 +16,5 @@ struct SectionExercise: Equatable, Identifiable {
     let recommendedSeconds: ClosedRange<Int>?   // 권장 유지·지속 시간 (초)
     let recommendedRpe: ClosedRange<Int>?       // 권장 운동 강도 (RPE)
     let recommendedTools: [String]?             // 예: 초록색 밴드, 맨 몸
+    let order: Int                              // 구간 안에서의 운동 순서
 }

@@ -536,6 +536,26 @@ struct ExerciseDTOTests {
         )
     }
 
+    @Test func 빈_객체_JSON이면_디코딩_에러를_던진다() {
+        // Given: 키가 하나도 없는 빈 객체 JSON
+        let json = "{}"
+
+        // When / Then: 필수 키가 모두 없으므로 DecodingError
+        #expect(throws: DecodingError.self) {
+            try JSONDecoder().decode(ExerciseDTO.self, from: Data(json.utf8))
+        }
+    }
+
+    @Test func 빈_문자열_JSON이면_디코딩_에러를_던진다() {
+        // Given: 내용이 아예 없는 빈 문자열
+        let json = ""
+
+        // When / Then: 올바른 JSON이 아니므로 DecodingError
+        #expect(throws: DecodingError.self) {
+            try JSONDecoder().decode(ExerciseDTO.self, from: Data(json.utf8))
+        }
+    }
+
     @Test func id가_없는_JSON이면_디코딩_에러를_던진다() {
         // Given: id가 빠진 JSON
         let json = """
